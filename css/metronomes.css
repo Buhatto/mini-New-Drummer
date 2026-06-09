@@ -1,0 +1,32 @@
+.metronomes-card {
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto 40px auto;
+}
+.card .bpm {
+  font-size: 2.5rem;
+  margin: 10px 0;
+}
+
+.card input {
+  width: 100%;
+  margin: 20px 0;
+  accent-color: var(--primary);
+}
+
+.card .button {
+  font-size: 16px;
+  width: 100%;
+}
+
+.table-cross {
+  color: var(--accent);
+}
+.table-star {
+  color: var(--primary);
+  font-weight: bold;
+}
+.table-dot {
+  color: #00ffcc;
+  font-weight: bold;
+}

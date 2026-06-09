@@ -1,0 +1,11 @@
+.card button {
+  width: 100%;
+}
+.modal-icon {
+  color: #00ffcc;
+  animation: pulseGlowSuccess 2s infinite alternate;
+}
+.modal-overlay button {
+  margin-top: 20px;
+  width: 100%;
+}

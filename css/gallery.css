@@ -1,0 +1,51 @@
+.gallery-item {
+  border-radius: 12px;
+  overflow: hidden;
+  width: 365px;
+  height: 250px;
+  padding: 0;
+  border-top: none;
+}
+
+.gallery-item img,
+.gallery-item iframe {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+.swap-button {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.grid .card.gallery-item {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.grid .card.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.grid .card.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.flex-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}

@@ -1,0 +1,39 @@
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, var(--card-bg) 0%, var(--dark-pure) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: 16px;
+  margin-bottom: 50px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.hero div {
+  background: rgba(255, 77, 77, 0.2);
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #fff;
+  text-transform: uppercase;
+  margin: 0 0 15px 0;
+  background: linear-gradient(180deg, #ffffff 0%, #a1a1aa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero h3 {
+  margin: 0;
+  color: #ffd700;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto 25px auto;
+}

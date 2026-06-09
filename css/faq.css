@@ -1,0 +1,25 @@
+.faq-question {
+  background: #252525;
+  padding: 15px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+  border-left: 4px solid var(--primary);
+  border-radius: 0 10px 10px 0;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  transition: 0.3s;
+}
+.faq-question:hover {
+  background: #303030;
+}
+.faq-answer {
+  background: #1e1e1e;
+  padding: 0 20px;
+  max-height: 0;
+  overflow: hidden;
+  transition:
+    max-height 0.3s ease-out,
+    padding 0.3s ease-out;
+  border-radius: 0 0 10px 10px;
+}

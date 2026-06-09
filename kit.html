@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drum School | Устройство установки</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/kit.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="menu">
+        <a href="index.html" class="button">Главная</a>
+        <a href="catalog.html" class="button">Услуги и Цены</a>
+        <a href="theory.html" class="button">Базовая теория</a>
+        <a href="kit.html" class="button">Барабанная установка</a>
+        <a href="faq.html" class="button">Частые вопросы</a>
+        <a href="contacts.html" class="button">Контакты</a>
+      </nav>
+    </header>
+
+    <div class="container animate">
+      <h2>Из чего состоит барабанная установка?</h2>
+      <p class="kit-text">
+        Кликни на любой элемент, чтобы узнать его роль в груве!
+      </p>
+
+      <div class="kit-grid">
+        <div class="card kit-card" onclick="showInfo('snare')">
+          <div class="card-image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1626962131658-603aae425e19?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Малый барабан"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Малый барабан</h3>
+            <p>
+              Сердце установки. Задает четкий, пронзительный акцент на слабую
+              долю.
+            </p>
+          </div>
+        </div>
+
+        <div class="card kit-card" onclick="showInfo('bass')">
+          <div class="card-image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1623771859039-e435068f39d7?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Бас-бочка"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Бас-бочка</h3>
+            <p>
+              Самый большой барабан. Задает мощный низкочастотный фундамент.
+            </p>
+          </div>
+        </div>
+
+        <div class="card kit-card" onclick="showInfo('hihat')">
+          <div class="card-image-wrap">
+            <img
+              src="https://m.media-amazon.com/images/I/41GD94rPtKS.jpg"
+              alt="Хай-хэт"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Хай-хэт</h3>
+            <p>
+              Две тарелки на одной стойке, управляемые педалью. Ведет основной
+              пульс.
+            </p>
+          </div>
+        </div>
+
+        <div class="card kit-card" onclick="showInfo('toms')">
+          <div class="card-image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1701590223282-f137316edea0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Tom-toms"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Том-томы</h3>
+            <p>
+              Навесные и напольные барабаны. Используются для красивых переходов
+              (сбивок).
+            </p>
+          </div>
+        </div>
+
+        <div class="card kit-card" onclick="showInfo('cymbals')">
+          <div class="card-image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1602939444907-6e688c594a66?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Тарелки"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Тарелки Crash/Ride</h3>
+            <p>
+              Crash — для мощных акцентов, Ride — для постоянного ведения
+              рисунка.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div id="kit-info-box" class="card">
+        <h3 id="info-title"></h3>
+        <p id="info-text"></p>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>

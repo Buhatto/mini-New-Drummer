@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drum School | Главная</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/home.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="menu">
+        <a href="index.html" class="button">Главная</a>
+        <a href="catalog.html" class="button">Услуги и Цены</a>
+        <a href="theory.html" class="button">Базовая теория</a>
+        <a href="kit.html" class="button">Барабанная установка</a>
+        <a href="faq.html" class="button">Частые вопросы</a>
+        <a href="contacts.html" class="button">Контакты</a>
+      </nav>
+    </header>
+
+    <div class="container animate">
+      <section class="hero">
+        <h1>Школа Барабанов "New-Drumer"</h1>
+        <p>
+          Стань рок-звездой уже сегодня. Учим играть энергично, технично и с
+          кайфом!
+        </p>
+        <div>
+          <h3>Спецпредложение: Пробный урок - 0 руб!</h3>
+          <p>До конца акции осталось: <span id="countdown">--:--:--</span></p>
+        </div>
+        <button class="button" onclick="openModal()">Получить бонус</button>
+      </section>
+
+      <h2>Почему мы?</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Топ оборудование</h3>
+          <p>
+            Играем на установках Roland, Tama и Zildjian. Никакого старого
+            хлама.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Гибкий график</h3>
+          <p>
+            Занимайся утром, днем или вечером. Мы подстроимся под твое
+            расписание.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Выступления</h3>
+          <p>
+            Помогаем собрать свою группу и организуем концерты для учеников в
+            клубах города.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div id="bonusModal" class="modal-overlay">
+      <div class="modal-content animate">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <div class="modal-icon">⚡</div>
+        <h2>Твой Рок-Бонус Активирован!</h2>
+        <p>
+          Поздравляем! Ты получаешь <strong>скидку 15%</strong> на первый
+          абонемент в нашей школе.
+        </p>
+        <div class="promo-code">DRUM-ROCK-2026</div>
+        <p class="promo-text">
+          Назови этот промокод администратору или укажи в форме контактов!
+        </p>
+        <button class="button close-button" onclick="closeModal()">
+          Отлично, зажечь!
+        </button>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>

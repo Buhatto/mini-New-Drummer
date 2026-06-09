@@ -1,0 +1,22 @@
+.kit-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center; /* Вот эта магия центрует нижние блоки! */
+  margin-top: 30px;
+}
+.kit-text {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#kit-info-box {
+  margin-top: 40px;
+  display: none;
+  background: #252525;
+  border-color: var(--accent);
+}
+
+#info-title {
+  color: var(--accent);
+}

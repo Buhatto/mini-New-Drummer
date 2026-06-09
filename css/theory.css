@@ -1,0 +1,8 @@
+.theory-gold-card {
+  margin-top: 40px;
+  border-left: 4px solid var(--accent);
+}
+.first-step-text {
+  text-align: center;
+  color: var(--accent);
+}

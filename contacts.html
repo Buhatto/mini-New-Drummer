@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drum School | Контакты</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/contacts.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="menu">
+        <a href="index.html" class="button">Главная</a>
+        <a href="catalog.html" class="button">Услуги и Цены</a>
+        <a href="theory.html" class="button">Базовая теория</a>
+        <a href="kit.html" class="button">Барабанная установка</a>
+        <a href="faq.html" class="button">Частые вопросы</a>
+        <a href="contacts.html" class="button">Контакты</a>
+    </header>
+
+    <div class="container animate">
+      <h2>Ждем тебя на базе!</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Наши контакты</h3>
+          <p>📍 г. Москва, ул. Ритма, 10</p>
+          <p>📞 +7 (900) 123-45-67</p>
+          <p>✉️ info@newdrumer.ru</p>
+          <p>⏰ Работаем ежедневно: 10:00 — 22:00</p>
+        </div>
+        <div class="card">
+          <form id="drumForm">
+            <input type="text" id="name" placeholder="Твое имя" required />
+            <input type="email" id="email" placeholder="Твой Email" required />
+            <select id="level" required>
+              <option value="" disabled selected hidden>Твой опыт</option>
+              <option value="0">С нуля</option>
+              <option value="1">Немного играл(а)</option>
+              <option value="2">Профи</option>
+            </select>
+            <textarea
+              id="msg"
+              placeholder="Твоя любимая группа или вопрос?"
+            ></textarea>
+            <button type="submit" class="button">Отправить рок-заявку</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div id="successModal" class="modal-overlay">
+      <div class="modal-content animate">
+        <span class="modal-close" onclick="closeSuccessModal()">&times;</span>
+        <div class="modal-icon">✓</div>
+        <h2>Рок-заявка принята!</h2>
+        <p>
+          Наши администраторы уже прогревают палочки. Мы свяжемся с тобой в
+          течение 15 минут для подтверждения времени!
+        </p>
+        <div class="success-badge">ТЫ В ТЕМЕ ⚡</div>
+        <button class="button" onclick="closeSuccessModal()">
+          Жду звонка!
+        </button>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
